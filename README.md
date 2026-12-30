@@ -11,7 +11,9 @@
 |---|---|
 | 妖怪ウォッチバスターズ 赤猫団 / 白犬隊 | `YotaPlugin-Busters.3gx` |
 | 妖怪ウォッチ2 真打 | `YotaPlugin-Shinuchi.3gx` |
+| 妖怪ウォッチ2 元祖 / 本家 | `YotaPlugin-GansoHonke.3gx` |
 | 妖怪ウォッチ3 スキヤキ | `YotaPlugin-Sukiyaki.3gx` |
+| 妖怪ウォッチ3 スシ / テンプラ | `YotaPlugin-SushiTempura.3gx` |
 | 妖怪ウォッチバスターズ2 ソード / マグナム | `YotaPlugin-Busters2.3gx` |
 | 上のゲーム以外 | `YotaPlugin-Nocheat.3gx`（チートはなく、ツールだけ） |
 
@@ -23,7 +25,11 @@ SD カードの `luma/plugins/` の中に、ゲームのタイトル ID の名�
 | バスターズ 赤猫団 | `/luma/plugins/000400000016C700/YotaPlugin-Busters.3gx` |
 | バスターズ 白犬隊 | `/luma/plugins/000400000016C600/YotaPlugin-Busters.3gx` |
 | 真打 | `/luma/plugins/0004000000155100/YotaPlugin-Shinuchi.3gx` |
+| 元祖 | `/luma/plugins/000400000012F900/YotaPlugin-GansoHonke.3gx` |
+| 本家 | `/luma/plugins/000400000012F800/YotaPlugin-GansoHonke.3gx` |
 | スキヤキ | `/luma/plugins/00040000001AF400/YotaPlugin-Sukiyaki.3gx` |
+| スシ | `/luma/plugins/0004000000191000/YotaPlugin-SushiTempura.3gx` |
+| テンプラ | `/luma/plugins/0004000000191100/YotaPlugin-SushiTempura.3gx` |
 | バスターズ2 ソード | `/luma/plugins/00040000001C9400/YotaPlugin-Busters2.3gx` |
 | バスターズ2 マグナム | `/luma/plugins/00040000001C9C00/YotaPlugin-Busters2.3gx` |
 
